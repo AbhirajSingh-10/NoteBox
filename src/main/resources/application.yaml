@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: SmartKeep
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/smartkeep}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:database@123}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    open-in-view: false
+
+  flyway:
+  enabled: false
+
+server:
+  port: 8080
+
+SmartKeep:
+  user-id: 3b7bd8ef-9f7b-4b7d-8c8b-2e1c2b1407a6
+  password: random@123
